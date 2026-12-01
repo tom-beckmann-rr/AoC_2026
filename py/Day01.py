@@ -4,7 +4,7 @@
 import os
 script_dir = os.path.dirname(__file__)
 input_rel_path = "\\inputs\\day01.txt"
-input_abs_path = script_dir + input_rel_path
+input_abs_path = script_dir + "\\.." + input_rel_path
 
 # parse input
 input = []
