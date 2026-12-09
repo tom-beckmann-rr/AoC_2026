@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>79c95955-d130-4156-81e9-91894731316e</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>Day03.py</StartupFile>
+    <StartupFile>Day04.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -25,6 +25,7 @@
     <Compile Include="Day01.py" />
     <Compile Include="Day02.py" />
     <Compile Include="Day03.py" />
+    <Compile Include="Day04.py" />
   </ItemGroup>
   <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
   <!-- Uncomment the CoreCompile target to enable the Build command in
